@@ -20,3 +20,15 @@ venv/
 # OS
 Thumbs.db
 .DS_Store
+
+# Data Set
+Classification/dataset/
+!Classification/dataset/.gitkeep
+
+# Model
+Classification/model/
+!Classification/model/.gitkeep
+
+# output
+Classification/output/
+!Classification/output/.gitkeep
